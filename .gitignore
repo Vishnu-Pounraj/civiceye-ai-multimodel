@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Storage & uploaded files
+storage/raw/*
+storage/annotated/*
+storage/resolutions/*
+!storage/raw/.gitkeep
+!storage/annotated/.gitkeep
+!storage/resolutions/.gitkeep
+
+# Large ML weights
+ml_training/weights/*.pt
+ml_training/weights/*.onnx
+*.pt
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

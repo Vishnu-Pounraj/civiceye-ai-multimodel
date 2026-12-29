@@ -1,0 +1,12 @@
+# Multimodal AI Pipeline Dependencies
+# Install after core requirements when ready for local AI inference:
+#   pip install -r requirements-ai.txt
+#
+# Note: On Python 3.13, verify PyTorch wheel availability first.
+# If a package lacks a cp313 wheel on your machine, use Python 3.11/3.12 in a separate venv.
+
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+faster-whisper>=1.1.0
+sentence-transformers>=3.3.0
+imageio-ffmpeg>=0.5.1
